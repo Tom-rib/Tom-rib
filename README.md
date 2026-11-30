@@ -15,7 +15,7 @@
 
 <br>
 
-## `$ whoami`
+<img src="./image/banners/whoami.svg" width="100%" alt="$ whoami" />
 
 Je construis et documente des infrastructures de bout en bout : provisionnement Terraform,
 automatisation Ansible, clusters Kubernetes, chaînes CI/CD, cloud AWS et sécurisation des identités.
@@ -32,7 +32,7 @@ rejouable par quelqu'un d'autre. C'est ce que je cherche à faire en entreprise.
 
 <br>
 
-## `$ ls -la ~/projets`
+<img src="./image/banners/projets.svg" width="100%" alt="$ ls -la ~/projets" />
 
 <table>
 <tr>
@@ -127,7 +127,7 @@ Wireshark, déploiement PXE, électronique embarquée.
 
 <br>
 
-## `$ cat competences.txt`
+<img src="./image/banners/competences.svg" width="100%" alt="$ cat competences.txt" />
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=linux,debian,redhat,windows,bash,powershell,python,ansible,terraform,kubernetes,docker,aws,githubactions,nginx,mysql,git&theme=dark&perline=8" alt="Stack technique" />
@@ -147,7 +147,7 @@ Wireshark, déploiement PXE, électronique embarquée.
 
 <br>
 
-## `$ history --formation`
+<img src="./image/banners/formation.svg" width="100%" alt="$ history --formation" />
 
 ```console
 2027 → 2030   Cycle d'ingénieur — Administration systèmes, réseaux et cybersécurité
@@ -164,7 +164,7 @@ Wireshark, déploiement PXE, électronique embarquée.
 
 <br>
 
-## `$ cat roadmap.md`
+<img src="./image/banners/roadmap.svg" width="100%" alt="$ cat roadmap.md" />
 
 Aucune certification obtenue à ce jour. Celles que je prépare, dans l'ordre :
 
@@ -177,7 +177,7 @@ Aucune certification obtenue à ce jour. Celles que je prépare, dans l'ordre :
 
 <br>
 
-## `$ ssh contact@tom-ribero`
+<img src="./image/banners/contact.svg" width="100%" alt="$ ssh contact@tom-ribero" />
 
 Disponible pour une alternance de 3 ans à partir de septembre 2027, en région marseillaise.
 Le plus simple reste le mail.
